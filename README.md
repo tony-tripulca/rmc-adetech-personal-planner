@@ -1,1 +1,1 @@
-# RMC ADETech Quiz App
+# RMC ADETech Personal Planner
